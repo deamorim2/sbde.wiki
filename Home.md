@@ -12,5 +12,5 @@ Welcome to the sbde wiki!
 
 >SELECT * FROM TABLE
 
->Note<
+    Note
 
