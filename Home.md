@@ -1,6 +1,6 @@
 Welcome to the sbde wiki!
 
-# header1
+# header 1
 ## header 2
 ### header 3
 
@@ -17,3 +17,4 @@ Welcome to the sbde wiki!
     .
     .
 
+__text__
