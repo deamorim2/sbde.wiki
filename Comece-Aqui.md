@@ -2,11 +2,11 @@
 
 ## 1.1 Sobre Este Tutorial
 
-Esse Tutorial apresenta a implementação de um Sistema de Banco de Dados Espaciais e engloba as seguintes etapas:
+Esse Tutorial apresenta a implementação de um Sistema de Banco de Dados Espaciais em Sistema Gerenciador de Banco de Dados Objeto-Relacional e engloba as seguintes etapas:
 
 1. **Modelagem Conceitual**
 2. **Criação de Esquema Lógico**
-3. **Implementação Física** em Sistema Gerenciador de Banco de Dados Objeto-Relacional.
+3. **Implementação Física**
 
 ### 1.1.1. Instruções
 
@@ -58,7 +58,7 @@ Exemplo:
 
 >Marque a opção com a palavra _Confirma_
 
-## 1.2 Requisitos Tecnológicos
+## 1.2 Tecnologia
 
 Postgresql 9.1+
 
