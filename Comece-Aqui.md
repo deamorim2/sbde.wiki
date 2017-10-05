@@ -2,15 +2,13 @@
 
 ## 1.1 Sobre Este Tutorial
 
-Esse Tutorial apresenta a implementação de um Sistema de Banco de Dados Espaciais em Sistema Gerenciador de Banco de Dados Objeto-Relacional e engloba as seguintes etapas:
+Parte desse tutorial foi baseado no workshop [Introduction to PostGIS](http://workshops.boundlessgeo.com/postgis-intro/) da empresa [Boundless](https://boundlessgeo.com/) e está de acordo com a Licença Creative Commons Atribuição-NãoComercial-CompartilhaIgual 4.0 Internacional.
+
+Esse Tutorial foi expandido para apresentar uma solução completa de implementação de um Sistema de Banco de Dados Espaciais em Sistema Gerenciador de Banco de Dados Objeto-Relacional e engloba as seguintes etapas:
 
 1. **Modelagem Conceitual**
 2. **Criação de Esquema Lógico**
 3. **Implementação Física**
-
-
-Notação:
-Esse tutorial foi baseado no workshop [Introduction to PostGIS](http://workshops.boundlessgeo.com/postgis-intro/) da empresa [Boudless](https://boundlessgeo.com/) e está de acordo com a Licença Creative Commons Atribuição-NãoComercial-CompartilhaIgual 4.0 Internacional.
 
 ### 1.1.1. Instruções
 
