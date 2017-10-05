@@ -2,7 +2,7 @@
 
 ## 1.1 Sobre Este Tutorial
 
-Esse Tutorial compreende o desenvolvimento de um Sistema de Banco de Dados Espaciais e engloba as seguintes etapas:
+Esse Tutorial apresenta a implementação um Sistema de Banco de Dados Espaciais e engloba as seguintes etapas:
 
 1. **Modelagem Conceitual**
 2. **Criação de Esquema Lógico**
@@ -10,15 +10,15 @@ Esse Tutorial compreende o desenvolvimento de um Sistema de Banco de Dados Espac
 
 1.1.1. Instruções
 
-As instruções serão indicadas pelo tipo de notação abaixo:
+As instruções são indicadas pelo tipo de notação abaixo:
 
 Exemplo:
 
->Clique no botão `Next` para continuar.
+>Clique no botão _Next_ para continuar.
 
 1.1.2. Código
 
-Instruções em SQL ou PLPGSQL serão apresentadas em uma caixa como no formato abaixo:
+Instruções em SQL ou PLPGSQL são apresentadas em uma caixa como no formato abaixo:
 
     SELECT postgis_full_version();
 
@@ -44,12 +44,13 @@ Exemplo:
 
 1.1.5. Arquivos, Esquemas, Tabelas e Colunas
 
-Nomes de Arquivos, caminhos, Tabelas e Colunas são representados por uma caixa envltória ao nome como no exemplo abaixo:
+Nomes de Arquivos, Esquemas, Tabelas e Colunas são representados por uma caixa envoltória ao nome como no exemplo abaixo:
+
 >Selecione o atributo `nome` na tabela `municipio`.
 
 1.1.6. Menus, Submenus, Botões e Outros Elementos
 
-Menus/submenus, botões e outros elementos como campos ou check box são apresentados na formatação de texto itálico.
+Menus/submenus, botões e outros elementos de interface gráfica como campos ou check box são apresentados na formatação de texto itálico.
 
 Exemplo:
 
