@@ -18,21 +18,23 @@ Exemplo:
 
 1.1.2. Código
 
-Consultas em SQL serão apresentadas em uma caixa como no formato abaixo:
+Instruções  em SQL ou PLPGSQL serão apresentadas em uma caixa como no formato abaixo:
 
     SELECT postgis_full_version();
 
-Este exemplo pode ser executado a partir de uma janela de cosulta ou por meio de linha de comando.
+Este exemplo pode ser executado a partir de uma janela de consulta ou por meio de linhas de comando.
 
-1.2.3. Notes
+1.1.3. Notações
 
-Notes are used to provide information that is useful but not critical to the overall understanding of the topic.
+Notações são utilizadas para fornecer informações que são úteis, mas não são críticas para o entendimento do tópico.
 
-Note
+Exemplo:  
 
-If you haven’t eaten an apple today, the doctor may be on the way.
+    Notação:
 
-1.2.4. Functions
+    Aqui está o exemplo de uma notação que é útil, porém não é essencial ao entendimento do processo.
+
+1.1.4. Funções
 
 Where function names are defined in the text, they will be rendered in a bold font.
 
