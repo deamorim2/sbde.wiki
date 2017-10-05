@@ -1,6 +1,6 @@
 # 2 Criação do Banco de Dados Espaciais
 ## 2.1 Criação do Banco de Dados
->Abrir o programa PGADMIN III
+>Abrir o programa _PGADMIN III_
 
 >Clicar duas vezes na conexão _PostgreSQL 9.3_
 
