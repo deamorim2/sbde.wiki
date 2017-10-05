@@ -8,7 +8,7 @@ Esse Tutorial apresenta a implementação um Sistema de Banco de Dados Espaciais
 2. **Criação de Esquema Lógico**
 3. **Implementação Física** em Sistema Gerenciador de Banco de Dados Objeto-Relacional.
 
-1.1.1. Instruções
+### 1.1.1. Instruções
 
 As instruções são indicadas pelo tipo de notação abaixo:
 
@@ -16,7 +16,7 @@ Exemplo:
 
 >Clique no botão _Next_ para continuar.
 
-1.1.2. Código
+### 1.1.2. Código
 
 Instruções em SQL ou PLPGSQL são apresentadas em uma caixa como no formato abaixo:
 
@@ -24,7 +24,7 @@ Instruções em SQL ou PLPGSQL são apresentadas em uma caixa como no formato ab
 
 Este exemplo pode ser executado a partir de uma janela de consulta ou por meio de linhas de comando.
 
-1.1.3. Notações
+### 1.1.3. Notações
 
 Notações são utilizadas para fornecer informações que são úteis, mas não são críticas para o entendimento do tópico.
 
@@ -34,7 +34,7 @@ Exemplo:
     
     Aqui está o exemplo de uma notação que é útil, porém não é essencial ao entendimento do processo.
 
-1.1.4. Funções
+### 1.1.4. Funções
 
 As funções são definidas a partir de fonte de texto em negrito.
 
@@ -42,13 +42,13 @@ Exemplo:
 
 >**ST_Touches(geometry A, geometry B)** returns TRUE if either of the geometries’ boundaries intersect
 
-1.1.5. Arquivos, Esquemas, Tabelas e Colunas
+### 1.1.5. Arquivos, Esquemas, Tabelas e Colunas
 
 Nomes de Arquivos, Esquemas, Tabelas e Colunas são representados por uma caixa envoltória ao nome como no exemplo abaixo:
 
 >Selecione o atributo `nome` na tabela `municipio`.
 
-1.1.6. Menus, Submenus, Botões e Outros Elementos
+### 1.1.6. Menus, Submenus, Botões e Outros Elementos
 
 Menus/submenus, botões e outros elementos de interface gráfica como campos ou check box são apresentados na formatação de texto itálico.
 
