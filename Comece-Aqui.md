@@ -8,6 +8,10 @@ Esse Tutorial apresenta a implementação de um Sistema de Banco de Dados Espaci
 2. **Criação de Esquema Lógico**
 3. **Implementação Física**
 
+
+Notação:
+Esse tutorial foi baseado no workshop [Introduction to PostGIS](http://workshops.boundlessgeo.com/postgis-intro/) da empresa [Boudless](https://boundlessgeo.com/) e está de acordo com a Licença Creative Commons Atribuição-NãoComercial-CompartilhaIgual 4.0 Internacional.
+
 ### 1.1.1. Instruções
 
 As instruções são indicadas pelo tipo de notação abaixo:
