@@ -18,7 +18,7 @@ Exemplo:
 
 1.1.2. Código
 
-Instruções  em SQL ou PLPGSQL serão apresentadas em uma caixa como no formato abaixo:
+Instruções em SQL ou PLPGSQL serão apresentadas em uma caixa como no formato abaixo:
 
     SELECT postgis_full_version();
 
@@ -31,31 +31,31 @@ Notações são utilizadas para fornecer informações que são úteis, mas não
 Exemplo:  
 
     Notação:
-
+    
     Aqui está o exemplo de uma notação que é útil, porém não é essencial ao entendimento do processo.
 
 1.1.4. Funções
 
-Where function names are defined in the text, they will be rendered in a bold font.
+As funções são definidas a partir de fonte de texto em negrito.
 
-For example:
+Exemplo:
 
-ST_Touches(geometry A, geometry B) returns TRUE if either of the geometries’ boundaries intersect
-1.2.5. Files, Tables and Column Names
+>**ST_Touches(geometry A, geometry B)** returns TRUE if either of the geometries’ boundaries intersect
 
-File names, paths, table names and column names will be shown in fixed-width font.
+1.1.5. Arquivos, Esquemas, Tabelas e Colunas
 
-For example:
+Nomes de Arquivos, caminhos, Tabelas e Colunas são representados por uma caixa envltória ao nome como no exemplo abaixo:
+>Selecione o atributo `nome` na tabela `municipio`.
 
-Select the name column in the nyc_streets table.
-1.2.6. Menus and Form elements
+1.1.6. Menus, Submenus, Botões e Outros Elementos
 
-Menus/submenus and form elements such as fields or check boxes and other on-screen artifacts are displayed in italics.
+Menus/submenus, botões e outros elementos como campos ou check box são apresentados na formatação de texto itálico.
 
-For example:
+Exemplo:
 
-Click on the File > New menu. Check the box that says Confirm.
+>Clique em _Arquivo > Novo_.
 
+>Marque a opção com a palavra _Confirma_
 
 ## 1.2 Requisitos Tecnológicos
 
