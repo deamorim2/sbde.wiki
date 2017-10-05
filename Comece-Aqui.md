@@ -2,7 +2,7 @@
 
 ## 1.1 Sobre Este Tutorial
 
-Esse Tutorial apresenta a implementação um Sistema de Banco de Dados Espaciais e engloba as seguintes etapas:
+Esse Tutorial apresenta a implementação de um Sistema de Banco de Dados Espaciais e engloba as seguintes etapas:
 
 1. **Modelagem Conceitual**
 2. **Criação de Esquema Lógico**
