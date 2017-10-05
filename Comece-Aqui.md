@@ -62,8 +62,8 @@ Exemplo:
 
 ## 1.2 Tecnologia
 
-Postgresql 9.1+
+Postgresql 9.0+
 
 PostGIS 2.0+
 
-QGIS 2.14+
+QGIS 2.0+
