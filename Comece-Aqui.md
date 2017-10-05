@@ -1,12 +1,67 @@
 # 1. Comece Aqui 
+
 ## 1.1 Sobre Este Tutorial
-Esse Tutorial de Sistema de Banco de Dados Espaciais engloba a modelagem conceitual, criação do esquema lógico e implementação física em sistema de banco de dados objeto-relacional.
+
+Esse Tutorial compreende o desenvolvimento de um Sistema de Banco de Dados Espaciais e engloba as seguintes etapas:
+
+1. **Modelagem Conceitual**
+2. **Criação de Esquema Lógico**
+3. **Implementação Física** em Sistema Gerenciador de Banco de Dados Objeto-Relacional.
+
+1.1.1. Instruções
+
+As instruções serão indicadas pelo tipo de notação abaixo:
+
+Exemplo:
+
+>Clique no botão `Next` para continuar.
+
+1.1.2. Código
+
+Consultas em SQL serão apresentadas em uma caixa como no formato abaixo:
+
+    SELECT postgis_full_version();
+
+Este exemplo pode ser executado a partir de uma janela de cosulta ou por meio de linha de comando.
+
+1.2.3. Notes
+
+Notes are used to provide information that is useful but not critical to the overall understanding of the topic.
+
+Note
+
+If you haven’t eaten an apple today, the doctor may be on the way.
+
+1.2.4. Functions
+
+Where function names are defined in the text, they will be rendered in a bold font.
+
+For example:
+
+ST_Touches(geometry A, geometry B) returns TRUE if either of the geometries’ boundaries intersect
+1.2.5. Files, Tables and Column Names
+
+File names, paths, table names and column names will be shown in fixed-width font.
+
+For example:
+
+Select the name column in the nyc_streets table.
+1.2.6. Menus and Form elements
+
+Menus/submenus and form elements such as fields or check boxes and other on-screen artifacts are displayed in italics.
+
+For example:
+
+Click on the File > New menu. Check the box that says Confirm.
+
 
 ## 1.2 Requisitos Tecnológicos
 
 Postgresql 9.1+
 
 PostGIS 2.0+
+
+QGIS 2.14+
 
 # Licença
 <a rel="license" href="http://creativecommons.org/licenses/by-nc-sa/4.0/"><img alt="Licença Creative Commons" style="border-width:0" src="https://i.creativecommons.org/l/by-nc-sa/4.0/88x31.png" /></a><br />Este obra está licenciado com uma Licença <a rel="license" href="http://creativecommons.org/licenses/by-nc-sa/4.0/">Creative Commons Atribuição-NãoComercial-CompartilhaIgual 4.0 Internacional</a>.
