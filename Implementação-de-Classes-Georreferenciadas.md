@@ -65,17 +65,26 @@ Sistema de referência espacial: SIRGAS 2000 (SRS 4674)
 
 Codificação da fonte de dados tabulares: ISO-8859-1 (latin1)
 
-### 3.1.3 Descrição dos atributos dos sistemas de arquivos tis_sirgas2000.shp (shapefiles):
+### 3.1.3 Descrição dos atributos dos sistemas de arquivos LIM_Terra_Indigena_A.shp (shapefiles):
 
-id_objeto – código da terra indígena
-nome – nome da terra indígena
-nomeabrev - nome abreviado
-Geometriaa - geometria
-perimetroo - perímetro oficial
-areaoficia – área oficial da terra indígena (ha)
-grupoetnic – nome dos grupos etnicos da terra indígena
-datasituac - data de quando foi estabelecido a situação
-situacaoju – fases do procedimento administrativo demarcatório das terras tradicionalmente ocupadas
+* id_objeto – código da terra indígena
+
+* nome – nome da terra indígena
+
+* nomeabrev - nome abreviado
+
+* Geometriaa - geometria
+
+* perimetroo - perímetro oficial
+
+* areaoficia – área oficial da terra indígena (ha)
+
+* grupoetnic – nome dos grupos etnicos da terra indígena
+
+* datasituac - data de quando foi estabelecido a situação
+
+* situacaoju – fases do procedimento administrativo demarcatório das terras tradicionalmente ocupadas
+
 nometi - nome da terra indígena
 
 >Abrir o programa _PGADMIN III_
