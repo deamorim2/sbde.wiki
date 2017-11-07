@@ -8,7 +8,7 @@ PostGIS 2.1+
 ## 2.1 Criação do Banco de Dados
 >Abrir o programa _PGADMIN III_
 
->Clicar duas vezes na conexão _PostgreSQL 9.3_
+>Clicar duas vezes na conexão _PostgreSQL 9.x_
 
 >Clicar duas vezes no item _Database_
 
