@@ -24,7 +24,7 @@ PostGIS 2.1+
 
 ## 2.2 Criação da Extensão Espacial
 
->Selecionar o banco recém-criado `sbde` e clicar no ícone do _Execute Arbitrary SQL Queries_:
+>Selecionar o banco recém-criado `sbde` e clicar no ícone _Execute Arbitrary SQL Queries_:
 
 ![](https://github.com/deamorim2/sbde/blob/master/wiki/bot%C3%A3o_execute_arbitrary_sql_queries.png)
 
@@ -37,3 +37,5 @@ PostGIS 2.1+
 >Clicar no botão _Execute Query_:
 
 ![](https://github.com/deamorim2/sbde/blob/master/wiki/bot%C3%A3o_execute_query.png)
+
+Banco de Dados Espaciais criado com sucesso!
