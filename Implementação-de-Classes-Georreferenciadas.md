@@ -88,7 +88,7 @@ Codificação da fonte de dados tabulares: ISO-8859-1 (latin1)
 
 nometi - nome da terra indígena
 
-### 3.1.4 Inserção dos dados georreferenciados no Banco de Dados Espaciais `sbde`
+### 3.1.4 Inserção dos dados georreferenciados no Banco de Dados Espaciais `sbde` (via QGIS)
 
 >Selecionar o menu _PGADMIN III>Plugins>PostGIS Shapefile and DBF loader 2.1_
 
