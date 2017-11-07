@@ -88,8 +88,29 @@ Codificação da fonte de dados tabulares: ISO-8859-1 (latin1)
 
 nometi - nome da terra indígena
 
->Abrir o programa _PGADMIN III_
+### 3.1.4 Inserção dos dados georreferenciados no Banco de Dados Espaciais `sbde`
 
->Clicar duas vezes na conexão _PostgreSQL 9.x_
+>Selecionar o menu _PGADMIN III>Plugins>PostGIS Shapefile and DBF loader 2.1_
 
->Clicar duas vezes no item _Database_
+>Clicar no botão _View connection details..._
+
+>Inserir os parâmetros abaixo e depois clicar no botão _OK_
+
+>Clicar no botão Add File
+
+>Selecionar o arquivo de sistema shapefile tis_sirgas2000.shp que estão no diretório c:\SBDE e depois clicar no botão Open
+
+>Clicar duas vezes no valor SRID de cada arquivo de sistema e configurar o SRID para 4674
+
+>Clicar no arquivo de sistema e clicar no botão Options...
+
+>Configurar a codificação do arquivo de caractere DBF como utf-8 e depois clicar no botão OK.
+ 
+>Clicar no botão Import
+
+>Verificar no Log Window se todos os arquivos foram importados corretamente.
+
+>Verificar os dados importados no banco de dados:
+
+Server Groups/Servers/Databases/sbde>Schemas>Public>Tables
+
