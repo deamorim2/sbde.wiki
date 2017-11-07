@@ -60,7 +60,7 @@ Exemplo:
 
 >Marque a opção com a palavra _Confirma_
 
-## 1.2 Tecnologia
+## 1.2 Requisitos Tecnológicos
 
 Postgresql 9.0+
 
