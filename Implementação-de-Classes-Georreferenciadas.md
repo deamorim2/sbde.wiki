@@ -55,7 +55,8 @@ Segundo a FUNAI, se define como Aldeia Indígena a casa ou conjunto de casas ou 
 
 A Base Territorial considera aldeias indígenas de, no mínimo, 20 habitantes indígenas em uma ou mais moradias.
 
-**NOTA IMPORTANTE:**Em regra geral, as aldeias indígenas, estão contidas em terras indígenas. Entretanto, a FUNAI admite a existência de aldeias indígenas fora das terras indígenas.
+**NOTA IMPORTANTE:**
+Em regra geral, as aldeias indígenas, estão contidas em terras indígenas. Entretanto, a FUNAI admite a existência de aldeias indígenas fora das terras indígenas.
 
 ### 3.1.2 Sistema de arquivos georreferenciados:
 
