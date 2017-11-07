@@ -4,7 +4,7 @@
 
 ### 3.1.1 Resumo:
 
-Os dados de entrada compreendem os sistemas de arquivos com dados georreferenciados no formato shapefile das Terras Indígenas do Brasil a partir da Base Cartográfica Contínua do Brasil 1:250.000 (2015)
+Os dados de entrada compreendem os sistemas de arquivos com dados georreferenciados no formato shapefile das Terras Indígenas do Brasil (LIM_Terra_Indigena_A.shp) a partir da Base Cartográfica Contínua do Brasil 1:250.000 (2015)
 
 [ftp://geoftp.ibge.gov.br/cartas_e_mapas/bases_cartograficas_continuas/bc250/versao2015/](ftp://geoftp.ibge.gov.br/cartas_e_mapas/bases_cartograficas_continuas/bc250/versao2015/) 
 
