@@ -17,13 +17,23 @@ PostGIS 2.1+
 >Inserir o seguinte parâmetro:
 
     Name: sbde    
-![](https://github.com/deamorim2/sbde/blob/master/wiki/fig01.png)
+
+![](https://github.com/deamorim2/sbde/blob/master/wiki/create_sbde.png)
+
 >Clicar no botão _OK_
 
 ## 2.2 Criação da Extensão Espacial
 
->Selecionar o banco recém-criado `sbde` e clicar no ícone do painel de comando SQL:   
+>Selecionar o banco recém-criado `sbde` e clicar no ícone do _Execute Arbitrary SQL Queries_:
 
->Inserir a seguinte instrução no painel de comando do PGAdmin III e clicar no botão de execução da instrução:   
+![](https://github.com/deamorim2/sbde/blob/master/wiki/bot%C3%A3o_execute_arbitrary_sql_queries.png)
+
+>Inserir a seguinte instrução no painel de comando do PGAdmin III:
 
     CREATE EXTENSION postgis;
+
+![](https://github.com/deamorim2/sbde/blob/master/wiki/create_postgis.png)
+
+>Clicar no botão _Execute Query_:
+
+![](https://github.com/deamorim2/sbde/blob/master/wiki/bot%C3%A3o_execute_query.png)
