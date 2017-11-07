@@ -4,7 +4,9 @@
 
 ### 3.1.1 Resumo:
 
-Os dados de entrada compreendem os sistemas de arquivos com dados georreferenciados no formato shapefile das Terras Indígenas do Brasil.
+Os dados de entrada compreendem os sistemas de arquivos com dados georreferenciados no formato shapefile das Terras Indígenas do Brasil a partir da Base Cartográfica Contínua do Brasil 1:250.000 (2015)
+
+[ftp://geoftp.ibge.gov.br/cartas_e_mapas/bases_cartograficas_continuas/bc250/versao2015/](ftp://geoftp.ibge.gov.br/cartas_e_mapas/bases_cartograficas_continuas/bc250/versao2015/) 
 
 **Terras Indígenas Tradicionalmente Ocupadas**
 
@@ -57,7 +59,7 @@ A Base Territorial considera aldeias indígenas de, no mínimo, 20 habitantes in
 
 ### 3.1.2 Sistema de arquivos georreferenciados:
 
-tis_sirgas2000.shp – Terras Indígenas
+LIM_Terra_Indigena_A.shp – Terras Indígenas
 
 Sistema de referência espacial: SIRGAS 2000 (SRS 4674)
 
