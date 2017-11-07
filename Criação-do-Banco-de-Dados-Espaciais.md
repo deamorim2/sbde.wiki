@@ -1,4 +1,10 @@
 # 2 Criação do Banco de Dados Espaciais
+**Pré-requisitos:**
+
+PostgreSQL 9.3+
+
+PostGIS 2.1+
+
 ## 2.1 Criação do Banco de Dados
 >Abrir o programa _PGADMIN III_
 
