@@ -17,7 +17,7 @@ PostGIS 2.1+
 >Inserir o seguinte parâmetro:
 
     Name: sbde    
-
+![](https://github.com/deamorim2/sbde/blob/master/wiki/fig01.png)
 ## 2.2 Criação da Extensão Espacial
 
 >Selecionar o banco recém-criado `sbde` e clicar no ícone do painel de comando SQL:   
