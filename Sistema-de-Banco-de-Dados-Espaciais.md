@@ -4,11 +4,11 @@ Sistemas de Banco de Dados podem ser classificados de diversas formas dependendo
 
 De acordo com o modelo de dados, podemos citar os sistemas: 1) hierárquico, 2) Rede, 3) Relacional, 4) Orientado a Objeto, 5) Objeto-Relacional e 6) NOSQL.
 
-De acordo com a natureza dos dados armazenados, pode-se dividir os sistema de banco de dados em sistemas de informações espaciais e sistemas de informações não espaciais.
+De acordo com a natureza dos dados armazenados, pode-se dividir os sistema de banco de dados em sistemas de banco de dados espaciais e não espaciais.
 
-Os Sistemas de Banco de Dados ainda podem ser divididos nos tipos distribuídos e não distribuídos (desktop).
+Os Sistemas de Banco de Dados ainda podem ser divididos nos tipos distribuídos e não distribuídos(desktop).
 
-A ferramenta tecnológica utilizada nesse curso englobará o Sistema Gerenciador de Banco de Dados Objeto-Relacional distribuído PostgreSQL e a extensão espacial PostGIS.  
+A ferramenta tecnológica utilizada nesse curso englobará o Sistema Gerenciador de Banco de Dados Objeto-Relacional distribuído PostgreSQL e a extensão espacial PostGIS.
 
 Assim como o PostGIS, o Oracle Spatial é a extensão espacial para o Sistema Gerenciador de Banco de Dados Objeto-Relacional Oracle. Mas o que isso significa? O que torna um sistema de banco de dados convencionais em um sistema de banco de dados espaciais?
 
@@ -16,15 +16,15 @@ A resposta curta, é...
 
 Os sistemas de bancos de dados espaciais armazenam e manipulam objetos espaciais como qualquer outro objeto no sistema de banco de dados.
 
-A seguir, abordaremos brevemente a evolução dos sistema de bancos de dados espaciais e, em seguida, analisaremos três aspectos que associam dados espaciais a um sistema de banco de dados - tipos de dados, índices e funções.
+A seguir, abordaremos brevemente a evolução dos sistema de dados espaciais e, em seguida, analisaremos três aspectos que associam dados espaciais a um sistema de banco de dados - tipos de dados, índices e funções.
 
 Os tipos de dados espaciais referem-se aos formatos vetorial e raster. Ponto, Linha e Polígono são exemplos de dados  espaciais vetoriais. Uma imagem de satélite ou um modelo digital de elevação são exemplos de dados espaciais do tipo raster.
 
 A indexação espacial multidimensional é utilizada para processamento eficiente de operações espaciais.
 
-As funções espaciais, utilizadas em SQL, são para consultas de propriedades espaciais e relacionamentos.
+As funções espaciais, utilizadas em SQL, são para consultas de propriedades geométricas e relacionamentos espaciais.
 
-Combinados, tipos de dados espaciais, índices e funções fornecem uma estrutura flexível para desempenho e análise otimizados.
+Combinados, tipos de dados espaciais, índices espaciais e funções espaciais, fornecem uma estrutura flexível para desempenho e análise espaciais otimizadas, a partir de um grande volume de dados ou consultas complexas.
 
 No início
 
@@ -45,7 +45,6 @@ No Brasil, o termo Sistema de Banco de Dados Geográficos é bem mais difundido 
 
 Um banco de dados comum possui strings, números e datas. Um banco de dados espacial adiciona tipos adicionais (espaciais) para representar recursos geográficos. Esses tipos de dados espaciais abstraem e encapsulam estruturas espaciais, como limites e dimensões. Em muitos aspectos, os tipos de dados espaciais podem ser entendidos simplesmente como formas.
 
-_images / hierarchy.png
 Os tipos de dados espaciais são organizados em uma hierarquia de tipos. Cada sub-tipo herda a estrutura (atributos) e o comportamento (métodos ou funções) do seu super-tipo.
 
 2.1.3. Índices espaciais e caixas de encadernação
