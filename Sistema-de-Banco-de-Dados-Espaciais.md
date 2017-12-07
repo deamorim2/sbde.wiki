@@ -1,42 +1,43 @@
 (EM ANDAMENTO)
 
-Sistemas de Banco de Dados podem ser classificados de diversas formas dependendo do tipo de critério utilizado.
+Sistemas de Banco de Dados podem ser classificados de diversas formas dependendo do tipo de critério utilizado (Yeung & Hall, 2007).
 
-De acordo com o modelo de dados, podemos citar os sistemas: 1) hierárquico, 2) Rede, 3) Relacional, 4) Orientado a Objeto e 5) Objeto-Relacional.
+De acordo com o modelo de dados, podemos citar os sistemas: 1) hierárquico, 2) Rede, 3) Relacional, 4) Orientado a Objeto, 5) Objeto-Relacional e 6) NOSQL.
 
 De acordo com a natureza dos dados armazenados, pode-se dividir os sistema de banco de dados em sistemas de informações espaciais e sistemas de informações não espaciais.
 
-Os Sistemas de Banco de Dados ainda podem ser divididos nos tipos distribuídos e não distribuídos (desktop)
+Os Sistemas de Banco de Dados ainda podem ser divididos nos tipos distribuídos e não distribuídos (desktop).
 
-A ferramenta tecnológica utilizada nesse curso englobará o Sistema Gerenciador de Banco de Dados Objeto-Relacional PostgreSQL e a extensão espacial PostGIS.    
+A ferramenta tecnológica utilizada nesse curso englobará o Sistema Gerenciador de Banco de Dados Objeto-Relacional distribuído PostgreSQL e a extensão espacial PostGIS.  
 
-Assim como o PostGIS, o Oracle Spatial é a extensão espacial para o Sistema Gerenciador de Banco de Dados Objeto-Relacional Oracle. Mas o que isso significa? O que torna um banco de dados convencionais em um banco de dados espaciais?
+Assim como o PostGIS, o Oracle Spatial é a extensão espacial para o Sistema Gerenciador de Banco de Dados Objeto-Relacional Oracle. Mas o que isso significa? O que torna um sistema de banco de dados convencionais em um sistema de banco de dados espaciais?
 
 A resposta curta, é...
 
-Os bancos de dados espaciais armazenam e manipulam objetos espaciais como qualquer outro objeto no banco de dados.
+Os sistemas de bancos de dados espaciais armazenam e manipulam objetos espaciais como qualquer outro objeto no sistema de banco de dados.
 
-A seguir, abordaremos brevemente a evolução dos bancos de dados espaciais e, em seguida, analisaremos três aspectos que associam dados espaciais a um banco de dados - tipos de dados, índices e funções.
+A seguir, abordaremos brevemente a evolução dos sistema de bancos de dados espaciais e, em seguida, analisaremos três aspectos que associam dados espaciais a um sistema de banco de dados - tipos de dados, índices e funções.
 
-Os tipos de dados espaciais referem-se a formas como ponto, linha e polígono;
+Os tipos de dados espaciais referem-se aos formatos vetorial e raster. Ponto, Linha e Polígono são exemplos de dados  espaciais vetoriais. Uma imagem de satélite ou um modelo digital de elevação são exemplos de dados espaciais do tipo raster.
 
-A indexação espacial multidimensional é utilizada para processamento eficiente de operações espaciais;
-As funções espaciais, colocadas em SQL, são para consultas de propriedades espaciais e relacionamentos.
+A indexação espacial multidimensional é utilizada para processamento eficiente de operações espaciais.
+
+As funções espaciais, utilizadas em SQL, são para consultas de propriedades espaciais e relacionamentos.
+
 Combinados, tipos de dados espaciais, índices e funções fornecem uma estrutura flexível para desempenho e análise otimizados.
 
 2.1.1. No início
 
-Nas implementações legais de GIS de primeira geração, todos os dados espaciais são armazenados em arquivos planos e é necessário um software GIS especial para interpretar e manipular os dados. Esses sistemas de gerenciamento de primeira geração são projetados para atender às necessidades dos usuários, onde todos os dados necessários estão dentro do domínio organizacional do usuário. Eles são sistemas proprietários e autônomos construídos especificamente para manipulação de dados espaciais.
+Nas implementações de Sistemas de Informações Geográficas (SIG/GIS) de primeira geração, todos os dados espaciais são armazenados em arquivos planos e é necessário um software GIS especial para interpretar e manipular os dados. Esses sistemas de gerenciamento de primeira geração são projetados para atender às necessidades dos usuários, onde todos os dados necessários estão dentro do domínio organizacional. Eles são sistemas proprietários e autônomos construídos especificamente para manipulação de dados espaciais.
 
 Os sistemas espaciais de segunda geração armazenam alguns dados em bancos de dados relacionais (geralmente o "atributo" ou partes não espaciais), mas ainda não possuem a flexibilidade oferecida com a integração direta.
 
-Os verdadeiros bancos de dados espaciais nasceram quando as pessoas começaram a tratar os recursos espaciais como objetos de banco de dados de primeira classe.
+Os verdadeiros sistemas de bancos de dados espaciais nasceram quando as pessoas começaram a tratar os recursos espaciais como objetos de banco de dados de primeira classe.
 
-Os bancos de dados espaciais integram integralmente dados espaciais com um banco de dados relacional de objetos. A orientação muda de GIS-centrado para centrado no banco de dados.
+Os sistemas de banco de dados espaciais integram dados espaciais em um sistema de banco de dados objeto-relacional. O foco das aplicações muda do SIG para o Sistema de Banco de Dados Espaciais.
 
-Nota
-
-Um sistema de gerenciamento de banco de dados espacial pode ser usado em aplicações além do mundo geográfico. Os bancos de dados espaciais são usados para gerenciar dados relacionados à anatomia do corpo humano, circuitos integrados de grande escala, estruturas moleculares e campos eletromagnéticos, entre outros.
+    **Nota**
+    No Brasil, o termo Sistema de Banco de Dados Geográficos é bem mais difundido que o termo Sistema de Banco de Dados Espaciais. Porém, os Sistemas de Banco de Dados Espaciais podem ser utilizado em aplicações além do mundo geográfico. Os bancos de dados espaciais são usados para gerenciar dados relacionados à anatomia do corpo humano, circuitos integrados de grande escala, estruturas moleculares e campos eletromagnéticos, entre outros. 
 
 2.1.2. Tipos de dados espaciais
 
@@ -117,3 +118,11 @@ Em resumo, a combinação de apoio para vários usuários, consultas ad hoc comp
 2.2.4.1. Institut Geographique National, FranceIGN é a agência nacional de mapeamento da França, e usa o PostGIS para armazenar o mapa topográfico de alta resolução do país, "BDUni". O BDUni tem mais de 100 milhões de recursos e é mantido por uma equipe de mais de 100 funcionários de campo que verificam as observações e adicionam novo mapeamento ao banco de dados diariamente. A instalação IGN usa o sistema transacional do banco de dados para garantir a consistência durante os processos de atualização e um sistema de espera quente para manter o tempo de atividade no caso de uma falha no sistema.
 
 2.2.4.2. GlobeXplorerGlobeXplorer é um serviço baseado na web que oferece acesso on-line a petabytes de imagens globais de satélite e aéreas. O GlobeXplorer usa o PostGIS para gerenciar os metadados associados ao catálogo de imagens, então as consultas para imagens primeiro buscam o catálogo PostGIS para encontrar a localização das imagens relevantes, depois puxa as imagens do armazenamento e as devolve ao cliente. Ao construir seu sistema, o GlobeXplorer tentou outros bancos de dados espaciais, mas acabou por se instalar no PostGIS devido à ótima combinação de preço e desempenho que oferece.2.2.5. Quais aplicativos oferecem suporte ao PostGIS? A PostGIS tornou-se um banco de dados espacial amplamente utilizado, e o número de programas de terceiros que oferecem suporte ao armazenamento e recuperação de dados usando o mesmo aumentou também. Os programas que oferecem suporte ao PostGIS incluem software de código aberto e proprietário em sistemas de servidor e desktop.
+
+REFERÊNCIAS BIBLIOGRÁFICAS
+
+Casanova, M., et. al.: Bancos de Dados Geográficos. Cap. 1, pp. 11-52. MundoGEO. 2005
+
+Yeung, A., Hall, G.: Spatial Database Systems. GeoJournal Library, vol 87(ch. 1), pp. 3-17. Springer, Heidelberd (2007)
+
+Elmasri, R. Navathe, B. Fundamentals of Database Systems, Chapter 1, pp. 3-28. 6th ed. 2011
