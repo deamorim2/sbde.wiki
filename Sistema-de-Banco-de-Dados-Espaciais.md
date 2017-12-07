@@ -36,8 +36,11 @@ Os verdadeiros sistemas de bancos de dados espaciais nasceram quando as pessoas 
 
 Os sistemas de banco de dados espaciais integram dados espaciais em um sistema de banco de dados objeto-relacional. O foco das aplicações muda do SIG para o Sistema de Banco de Dados Espaciais.
 
-    **Nota**
-    No Brasil, o termo Sistema de Banco de Dados Geográficos é bem mais difundido que o termo Sistema de Banco de Dados Espaciais. Porém, os Sistemas de Banco de Dados Espaciais podem ser utilizado em aplicações além do mundo geográfico. Os bancos de dados espaciais são usados para gerenciar dados relacionados à anatomia do corpo humano, circuitos integrados de grande escala, estruturas moleculares e campos eletromagnéticos, entre outros. 
+    Nota:
+    No Brasil, o termo Sistema de Banco de Dados Geográficos é bem mais difundido que o termo Sistema de Banco de Dados
+    Espaciais. Porém, os Sistemas de Banco de Dados Espaciais podem ser utilizado em aplicações além do mundo geográfico.
+    Os bancos de dados espaciais são usados para gerenciar dados relacionados à anatomia do corpo humano, circuitos
+    integrados de grande escala, estruturas moleculares e campos eletromagnéticos, entre outros. 
 
 2.1.2. Tipos de dados espaciais
 
