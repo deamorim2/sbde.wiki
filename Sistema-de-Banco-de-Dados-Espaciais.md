@@ -1,8 +1,16 @@
 (EM ANDAMENTO)
 
-Sistema de Banco de Dados espaciais compreende...
+Sistemas de Banco de Dados podem ser classificados de diversas formas dependendo do tipo de critério utilizado.
 
-O PostGIS é a extensão espacial para o Sistema Gerenciador de Banco de Dados Objeto-Relacional PostgreSQL. Assim como o PostGIS, o Oracle Spatial é a extensão espacial para o Sistema Gerenciador de Banco de Dados Objeto-Relacional Oracle. Mas o que isso significa? O que torna um banco de dados convencionais em um banco de dados espaciais?
+De acordo com o modelo de dados, podemos citar os sistemas: 1) hierárquico, 2) Rede, 3) Relacional, 4) Orientado a Objeto e 5) Objeto-Relacional.
+
+De acordo com a natureza dos dados armazenados, pode-se dividir os sistema de banco de dados em sistemas de informações espaciais e sistemas de informações não espaciais.
+
+Os Sistemas de Banco de Dados ainda podem ser divididos nos tipos distribuídos e não distribuídos (desktop)
+
+A ferramenta tecnológica utilizada nesse curso englobará o Sistema Gerenciador de Banco de Dados Objeto-Relacional PostgreSQL e a extensão espacial PostGIS.    
+
+Assim como o PostGIS, o Oracle Spatial é a extensão espacial para o Sistema Gerenciador de Banco de Dados Objeto-Relacional Oracle. Mas o que isso significa? O que torna um banco de dados convencionais em um banco de dados espaciais?
 
 A resposta curta, é...
 
@@ -16,8 +24,6 @@ A indexação espacial multidimensional é utilizada para processamento eficient
 As funções espaciais, colocadas em SQL, são para consultas de propriedades espaciais e relacionamentos.
 Combinados, tipos de dados espaciais, índices e funções fornecem uma estrutura flexível para desempenho e análise otimizados.
 
-
-875/5000
 2.1.1. No início
 
 Nas implementações legais de GIS de primeira geração, todos os dados espaciais são armazenados em arquivos planos e é necessário um software GIS especial para interpretar e manipular os dados. Esses sistemas de gerenciamento de primeira geração são projetados para atender às necessidades dos usuários, onde todos os dados necessários estão dentro do domínio organizacional do usuário. Eles são sistemas proprietários e autônomos construídos especificamente para manipulação de dados espaciais.
