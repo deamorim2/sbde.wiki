@@ -26,7 +26,7 @@ As funções espaciais, utilizadas em SQL, são para consultas de propriedades e
 
 Combinados, tipos de dados espaciais, índices e funções fornecem uma estrutura flexível para desempenho e análise otimizados.
 
-2.1.1. No início
+No início
 
 Nas implementações de Sistemas de Informações Geográficas (SIG/GIS) de primeira geração, todos os dados espaciais são armazenados em arquivos planos e é necessário um software GIS especial para interpretar e manipular os dados. Esses sistemas de gerenciamento de primeira geração são projetados para atender às necessidades dos usuários, onde todos os dados necessários estão dentro do domínio organizacional. Eles são sistemas proprietários e autônomos construídos especificamente para manipulação de dados espaciais.
 
@@ -36,11 +36,8 @@ Os verdadeiros sistemas de bancos de dados espaciais nasceram quando as pessoas 
 
 Os sistemas de banco de dados espaciais integram dados espaciais em um sistema de banco de dados objeto-relacional. O foco das aplicações muda do SIG para o Sistema de Banco de Dados Espaciais.
 
-    Nota:
-    No Brasil, o termo Sistema de Banco de Dados Geográficos é bem mais difundido que o termo Sistema de Banco de Dados
-    Espaciais. Porém, os Sistemas de Banco de Dados Espaciais podem ser utilizado em aplicações além do mundo geográfico.
-    Os bancos de dados espaciais são usados para gerenciar dados relacionados à anatomia do corpo humano, circuitos
-    integrados de grande escala, estruturas moleculares e campos eletromagnéticos, entre outros. 
+Nota:
+No Brasil, o termo Sistema de Banco de Dados Geográficos é bem mais difundido que o termo Sistema de Banco de Dados Espaciais. Porém, os Sistemas de Banco de Dados Espaciais podem ser utilizado em aplicações além do mundo geográfico. Os bancos de dados espaciais são usados para gerenciar dados relacionados à anatomia do corpo humano, circuitos integrados de grande escala, estruturas moleculares e campos eletromagnéticos, entre outros.
 
 2.1.2. Tipos de dados espaciais
 
