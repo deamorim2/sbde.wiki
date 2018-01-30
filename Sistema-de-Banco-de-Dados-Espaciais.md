@@ -2,7 +2,19 @@
 
 Sistemas de Banco de Dados podem ser classificados de diversas formas dependendo do tipo de critério utilizado (Yeung & Hall, 2007).
 
-De acordo com o modelo de dados, podemos citar os sistemas: 1) hierárquico, 2) Rede, 3) Relacional, 4) Orientado a Objeto, 5) Objeto-Relacional e 6) NOSQL.
+De acordo com o modelo de dados, podemos citar os sistemas:
+
+1) hierárquico
+
+2) Rede
+
+3) Relacional
+
+4) Orientado a Objeto
+
+5) Objeto-Relacional e
+
+6) NOSQL.
 
 De acordo com a natureza dos dados armazenados, pode-se dividir os sistema de banco de dados em sistemas de banco de dados espaciais e não espaciais.
 
