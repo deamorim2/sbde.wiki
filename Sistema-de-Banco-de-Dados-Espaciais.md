@@ -1,4 +1,4 @@
-(EM ANDAMENTO)
+(EM CONSTRUÇÃO)
 
 Sistemas de Banco de Dados podem ser classificados de diversas formas dependendo do tipo de critério utilizado (Yeung & Hall, 2007).
 
