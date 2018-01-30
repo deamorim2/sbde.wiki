@@ -4,7 +4,7 @@ Sistemas de Banco de Dados podem ser classificados de diversas formas dependendo
 
 De acordo com o modelo de dados, podemos citar os sistemas:
 
-1) hierárquico
+1) Hierárquico
 
 2) Rede
 
