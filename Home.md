@@ -1,4 +1,4 @@
-Welcome to the sbde wiki!
+Bem vindo ao material de apoio do curso de **Sistema de Banco de Dados Espaciais**
 
 # SUMÁRIO
 
