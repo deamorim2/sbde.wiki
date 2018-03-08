@@ -12,6 +12,6 @@ Bem vindo ao material de apoio do curso de **Sistema de Banco de Dados Espaciais
 
 4. [Criação do Banco de Dados Espaciais](https://github.com/deamorim2/sbde/wiki/4.-Criação-do-Banco-de-Dados-Espaciais)
 
-5. [Carregando os dados espaciais](https://github.com/deamorim2/sbde/wiki/5.-Carregando-os-dados-espaciais)
+5. [Carregando os Dados Espaciais](https://github.com/deamorim2/sbde/wiki/5.-Carregando-os-Dados-Espaciais)
 
 6. [Sobre os Dados Espaciais](https://github.com/deamorim2/sbde/wiki/6.-Sobre-os-Dados-Espaciais)
