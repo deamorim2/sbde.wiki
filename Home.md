@@ -20,7 +20,7 @@ Bem vindo ao material de apoio do curso de **Sistema de Banco de Dados Espaciais
 
 8. [Exercícios Consulta Simples SQL](https://github.com/deamorim2/sbde/wiki/08.-Exercícios-Consulta-Simples-SQL)
 
-9. [https://github.com/deamorim2/sbde/wiki/09.-Geometrias-(Dados-Espaciais)](https://github.com/deamorim2/sbde/wiki/09.-Geometrias-(Dados-Espaciais))
+9. [Geometrias (Dados Espaciais)](https://github.com/deamorim2/sbde/wiki/09.-Geometrias-(Dados-Espaciais))
 
 10. [Exercícios sobre Geometrias](https://github.com/deamorim2/sbde/wiki/10.-Exercícios-sobre-Geometrias)
 
