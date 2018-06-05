@@ -18,7 +18,7 @@ Bem vindo ao material de apoio do curso de **Sistema de Banco de Dados Espaciais
 
 7. [Consulta Simples SQL](https://github.com/deamorim2/sbde/wiki/07.-Consulta-Simples-SQL)
 
-8. [Exercícios Consulta Simples SQL](https://github.com/deamorim2/sbde/wiki/08.-Exercícios-Consulta-Simples-SQL)
+8. [Junção de Tabelas em SQL(Join)](https://github.com/deamorim2/sbde/wiki/08.-Junção-de-Tabelas-em-SQL(Join))
 
 9. [Dados Espaciais Geométricos](https://github.com/deamorim2/sbde/wiki/09.-Dados-Espaciais-Geom%C3%A9tricos)
 
